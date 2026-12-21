@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+.box {
+  border: 1px solid #000;
+  background-color: orange;
+  padding: 1em;
+}
+
+/* Plaats je oplossing hieronder */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 150px);
+}
+
+#box1 {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+#box2 {
+  grid-row: 2;
+  grid-column-start: 2;
+  grid-column-end: 4;
+}
+
+#box3 {
+  grid-row: 3;
+  grid-column-start: 3;
+  grid-column-end: 5;
+}
