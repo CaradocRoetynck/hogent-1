@@ -1,0 +1,23 @@
+package domein;
+
+public class Personage
+{
+
+	private Categorie categorie;
+	private String naam;
+
+	public String getNaam()
+	{
+		return this.naam;
+	}
+
+	public Categorie getCategorie()
+	{
+		return this.categorie;
+	}
+
+	public Personage(String naam, Categorie categorie)
+	{
+		throw new UnsupportedOperationException();
+	}
+}

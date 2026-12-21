@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bestel een pizza</title>
+    <link href="css/style.css" type="text/css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <form
+      action="mailto:caradoc.roetynkc@student.hogent.be"
+      method="post"
+      enctype="text/plain"
+    >
+      <fieldset>
+        <legend>Plaats Bestelling</legend>
+        <label for="naam">Naam</label>
+        <input
+          type="text"
+          name="Voornaam"
+          id=""
+          placeholder="Voornaam"
+          required
+        />
+        <br />
+        <input type="radio" name="levering" value="1618" />16-18
+        <input type="radio" name="levering" value="1820" checked />18-20
+        <input type="radio" name="levering" value="2022" />20-22
+        <br />
+        <input type="checkbox" name="extras" value="kaas" checked />kaas
+        <input type="checkbox" name="extras" value="hesp" />hesp
+        <input type="checkbox" name="extras" value="tomaten" checked />tomaten
+        <br />
+        <select name="pizza" size="3" id="pizza" multiple>
+          <option value="napolitano">napolitano</option>
+          <option value="4fromaggie">4fromaggie</option>
+          <option value="mozzarella">mozzarella</option>
+          <option value="speciale">speciale</option>
+          <option value="bolognaise">bolognaise</option>
+        </select>
+        <br />
+        <input type="number" name="aantal" id="" min="0" max="5" />
+        <br />
+        <textarea name="extra" id="extra" cols="30" rows="10">
+extra informatie</textarea
+        >
+         <br />
+        <!--    <form oninput="result.value=parseInt(a.value)+parseInt(b.value)">
+            
+                <input type="range" name="b" id="b" value="50">+
+                <input type="number" name="a" id="a" value="10"> =
+                <output name="result" for="a b">60</output>
+            
+            </form> -->
+        <br />
+        <input type="submit" value="Stuur" />
+      </fieldset>
+    </form>
+  </body>
+</html>

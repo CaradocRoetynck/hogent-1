@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;cui.StringConversion&apos; to &apos;Addition&apos;&#x0D;&#x0A;- Original project: &apos;MijnEersteProject&apos;&#x0D;&#x0A;- Original element: &apos;cui.StringConversion&apos;&#x0D;&#x0A;- Renamed element: &apos;cui.Addition&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;StringConversion&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;cui{StringConversion.java[StringConversion" matchStrategy="1" name="Addition" qualified="false" references="true" similarDeclarations="false" stamp="1695906033574" textual="false" version="1.0"/>
+</session>

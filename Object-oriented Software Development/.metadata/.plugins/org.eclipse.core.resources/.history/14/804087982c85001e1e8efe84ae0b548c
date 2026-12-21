@@ -1,0 +1,51 @@
+package domein;
+
+public class DomeinControllerw
+{
+
+	private CategorieRepository categorieRepository;
+	private PersonageRepository repository;
+	private PersonageRepository geselecteedPersonage;
+	private Categorie huidigCategorie;
+	private Personage huidigPersonage;
+
+	public void maakCategorie(String omschrijving, int kracht, int snelheid, int lenigheid)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void DomeinController()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public List<domein.PersonageDTO> geefPersonages()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void selecteerPersonage(String naam)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public PersonageDTO geefDetailsPersonage()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void selecteerCategorie(String omschrijving)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void registreerPersonage(String naam)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public List<String> geefCategorieen(String omschrijving)
+	{
+		throw new UnsupportedOperationException();
+	}
+}

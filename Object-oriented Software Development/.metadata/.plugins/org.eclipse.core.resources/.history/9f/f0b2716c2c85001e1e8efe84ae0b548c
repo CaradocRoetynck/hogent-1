@@ -1,0 +1,35 @@
+package domein;
+
+public class Categorie
+{
+
+	private String omschrijving;
+	private int kracht;
+	private int snelheid;
+	private int lenigheid;
+
+	public String getOmschrijving()
+	{
+		return this.omschrijving;
+	}
+
+	public int getKracht()
+	{
+		return this.kracht;
+	}
+
+	public int getSnelheid()
+	{
+		return this.snelheid;
+	}
+
+	public int getLenigheid()
+	{
+		return this.lenigheid;
+	}
+
+	public Categorie(String omschrijving, int kracht, int snelheid, int lenigheid)
+	{
+		throw new UnsupportedOperationException();
+	}
+}

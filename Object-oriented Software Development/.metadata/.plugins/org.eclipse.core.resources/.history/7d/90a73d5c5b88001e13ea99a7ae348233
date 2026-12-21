@@ -1,0 +1,19 @@
+package cui;
+
+import domein.Rechthoek;
+
+public class ExceptionVoorbeeld {
+
+	public static void main(String[] args) {
+		new ExceptionVoorbeeld().start();
+	}
+
+	private void start() {
+		
+		Rechthoek rechthoek = new Rechthoek();
+		
+		rechthoek.setLengte(-1);
+		
+	}
+
+}

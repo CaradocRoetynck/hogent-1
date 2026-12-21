@@ -1,0 +1,8 @@
+table {
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+td {
+    border: 1px black solid;
+}

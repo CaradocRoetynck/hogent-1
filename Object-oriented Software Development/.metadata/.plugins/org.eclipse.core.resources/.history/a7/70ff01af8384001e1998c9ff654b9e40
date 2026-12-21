@@ -1,0 +1,13 @@
+package dto;
+
+import java.math.BigDecimal;
+
+public record SpelerDTO(String naam, String voornaam, BigDecimal krediet, boolean adminRechten) {
+	// klasse SpelerDTO
+	
+	// GEEN setters!
+	
+	// ENKEL LEZEN!
+	
+	// naam(), komt overeen met getter
+}

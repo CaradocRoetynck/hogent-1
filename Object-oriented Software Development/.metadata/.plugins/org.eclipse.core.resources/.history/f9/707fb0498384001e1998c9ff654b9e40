@@ -1,0 +1,4 @@
+package dto;
+
+public record SpelerDTO(String naam, String voornaam, BigDecimal krediet, boolean adminRechten) {
+{}

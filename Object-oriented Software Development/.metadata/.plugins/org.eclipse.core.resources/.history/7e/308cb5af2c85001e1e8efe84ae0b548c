@@ -1,0 +1,29 @@
+package domein;
+
+import java.util.*;
+
+public class PersonageRepository
+{
+
+	private Collection<Personage> personages;
+
+	public PersonageRepository()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public List<domein.Personage> getPersonages()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void selecteerPersonage(String naam)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void voegToe(Personage personage)
+	{
+		throw new UnsupportedOperationException();
+	}
+}

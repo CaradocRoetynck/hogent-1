@@ -1,0 +1,603 @@
+2023-09-27 17:59:51,216 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-09-27 18:04:31,294 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-09-27 18:05:46,081 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-09-27 18:07:45,866 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-09-28 13:43:00,389 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-09-28 13:43:03,779 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-09-28 16:44:06,443 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-09-28 16:44:09,849 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-09-30 14:14:28,590 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-09-30 14:14:32,086 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-09-30 17:28:07,701 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-09-30 17:28:11,181 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-05 13:34:02,225 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-05 13:34:05,658 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-10 09:06:49,798 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-10 09:06:53,267 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-12 13:42:41,022 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-12 13:42:44,443 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-13 10:35:57,182 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-13 10:36:00,537 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-15 11:12:34,580 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-15 11:12:38,054 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-16 12:09:57,867 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-16 12:10:01,366 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 09:09:35,558 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-17 09:09:38,973 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 10:19:09,023 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-17 10:19:12,359 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:04:43,735 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-17 12:04:44,228 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2023-10-17 12:04:47,138 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:08:25,072 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-17 12:08:25,511 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2023-10-17 12:08:28,467 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:09:25,618 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-17 12:09:29,115 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:09:53,497 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-17 12:09:56,918 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:12:58,322 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-17 12:13:01,698 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-17 12:16:11,536 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-17 12:16:14,897 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-19 13:34:10,725 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-19 13:34:14,069 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-19 15:39:11,569 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-19 15:39:14,928 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-20 10:35:19,238 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-20 10:35:22,625 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-20 19:54:18,415 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-20 19:54:21,758 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-20 20:51:17,424 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-20 20:51:20,739 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-22 11:56:46,251 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-22 11:56:49,722 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-23 20:56:36,677 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-24 08:59:49,362 [Worker-18: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-24 08:59:51,079 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-24 10:10:40,656 [Worker-30: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-24 10:10:43,858 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-26 13:32:00,849 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-26 13:32:04,240 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-26 13:46:41,420 [Worker-10: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-26 13:46:44,649 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 10:35:18,070 [Worker-8: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 10:35:21,421 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 10:39:52,068 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 10:39:55,500 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 11:04:39,540 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 11:04:42,886 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 11:05:51,897 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 11:05:55,216 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 11:06:24,435 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 11:06:27,750 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-27 11:09:00,701 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-27 11:09:04,213 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-29 14:32:08,152 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-29 14:32:16,507 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-29 14:49:41,791 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-10-29 14:49:45,107 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-10-31 08:59:59,690 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-10-31 09:00:03,114 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-06 19:10:45,695 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-11-06 19:10:49,269 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-07 09:30:29,050 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-07 09:30:32,603 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-07 09:59:31,591 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-07 09:59:34,925 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-07 10:00:36,514 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-07 10:00:39,834 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-07 10:14:34,670 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-07 10:14:37,992 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-07 12:27:26,199 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-07 12:27:29,771 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-08 16:11:19,497 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-08 16:11:22,876 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-09 09:01:18,425 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-09 09:01:21,775 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-09 13:28:35,208 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-09 13:28:38,663 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-09 13:29:38,003 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-09 13:29:41,369 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-10 09:32:40,575 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-10 09:32:44,185 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-12 18:08:09,723 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2023-11-12 18:08:10,167 [Worker-2: Computing Git status for repository kodar] ERROR org.eclipse.jgit.util.FS - D:\run\media\fluffy_dragon\Windows\Users\kodar\.git: Not top-level directory
+java.nio.file.FileSystemException: D:\run\media\fluffy_dragon\Windows\Users\kodar\.git: Not top-level directory
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileStore.create(WindowsFileStore.java:109)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.getFileStore(WindowsFileSystemProvider.java:499)
+	at java.base/java.nio.file.Files.getFileStore(Files.java:1498)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.getFileStoreAttributes(FS.java:386)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.get(FS.java:370)
+	at org.eclipse.jgit.util.FS.getFileStoreAttributes(FS.java:942)
+	at org.eclipse.jgit.internal.storage.file.FileSnapshot.fileStoreAttributeCache(FileSnapshot.java:571)
+	at org.eclipse.jgit.internal.storage.file.FileSnapshot.getEffectiveRacyThreshold(FileSnapshot.java:504)
+	at org.eclipse.jgit.internal.storage.file.FileSnapshot.isRacyClean(FileSnapshot.java:490)
+	at org.eclipse.jgit.internal.storage.file.FileSnapshot.isModified(FileSnapshot.java:534)
+	at org.eclipse.jgit.internal.storage.file.FileSnapshot.isModified(FileSnapshot.java:342)
+	at org.eclipse.jgit.internal.storage.file.RefDirectory.scanRef(RefDirectory.java:1133)
+	at org.eclipse.jgit.internal.storage.file.RefDirectory.readRef(RefDirectory.java:1096)
+	at org.eclipse.jgit.internal.storage.file.RefDirectory.readAndResolve(RefDirectory.java:293)
+	at org.eclipse.jgit.internal.storage.file.RefDirectory.firstExactRef(RefDirectory.java:344)
+	at org.eclipse.jgit.lib.RefDatabase.findRef(RefDatabase.java:281)
+	at org.eclipse.jgit.lib.Repository.findRef(Repository.java:1102)
+	at org.eclipse.jgit.lib.Repository.resolve(Repository.java:475)
+	at org.eclipse.egit.core.RepositoryHandle.resolve(RepositoryHandle.java:268)
+	at org.eclipse.jgit.lib.IndexDiff.<init>(IndexDiff.java:272)
+	at org.eclipse.egit.core.internal.indexdiff.IndexDiffCacheEntry.lambda$8(IndexDiffCacheEntry.java:632)
+	at org.eclipse.egit.core.UnitOfWork.run(UnitOfWork.java:115)
+	at org.eclipse.egit.core.internal.indexdiff.IndexDiffCacheEntry.calcIndexDiffDataFull(IndexDiffCacheEntry.java:627)
+	at org.eclipse.egit.core.internal.indexdiff.IndexDiffCacheEntry$2.reload(IndexDiffCacheEntry.java:398)
+	at org.eclipse.egit.core.internal.indexdiff.IndexDiffCacheEntry$IndexDiffReloadJob.run(IndexDiffCacheEntry.java:775)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+2023-11-14 09:14:12,735 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-14 09:14:16,323 [JGit-FileStoreAttributeWriter-2] ERROR org.eclipse.jgit.util.FS - Cannot save config file 'FileBasedConfig[C:\Users\Scarlett\.config\jgit\config]'
+java.io.IOException: Creating directories for C:\Users\Scarlett\.config\jgit failed
+	at org.eclipse.jgit.util.FileUtils.mkdirs(FileUtils.java:414)
+	at org.eclipse.jgit.internal.storage.file.LockFile.lock(LockFile.java:141)
+	at org.eclipse.jgit.storage.file.FileBasedConfig.save(FileBasedConfig.java:203)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.saveToConfig(FS.java:768)
+	at org.eclipse.jgit.util.FS$FileStoreAttributes.lambda$5(FS.java:450)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2023-11-16 13:34:58,432 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2023-11-16 13:39:26,883 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-17 10:32:34,710 [Worker-23: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-17 11:43:50,566 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-17 11:52:33,405 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-21 09:31:46,909 [Worker-10: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2023-11-21 11:05:48,243 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.

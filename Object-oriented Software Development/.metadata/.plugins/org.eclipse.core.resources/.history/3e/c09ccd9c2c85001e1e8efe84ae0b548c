@@ -1,0 +1,29 @@
+package domein;
+
+import java.util.*;
+
+public class CategorieRepository
+{
+
+	private Collection<Categorie> categorieen;
+
+	public CategorieRepository()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public void voegToe(Categorie categorie)
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public List<domein.Categorie> getCategorieen()
+	{
+		throw new UnsupportedOperationException();
+	}
+
+	public Categorie geefCategorie(String omschrijving)
+	{
+		throw new UnsupportedOperationException();
+	}
+}

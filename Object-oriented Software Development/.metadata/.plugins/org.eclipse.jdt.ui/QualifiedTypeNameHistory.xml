@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="cui.VoorbeeldWhile"/>
+    <fullyQualifiedTypeName name="cui.VoorbeeldWhileDoWhile"/>
+    <fullyQualifiedTypeName name="cui.Voorbeeld"/>
+    <fullyQualifiedTypeName name="cui.VoorbeeldForDoWhile"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="cui.VoorbeeldPrimitieveDatatypen"/>
+    <fullyQualifiedTypeName name="java.lang.Integer"/>
+    <fullyQualifiedTypeName name="cui.H2_oef17"/>
+    <fullyQualifiedTypeName name="cui.H2_oef16"/>
+    <fullyQualifiedTypeName name="cui.H2_oef18"/>
+    <fullyQualifiedTypeName name="cui.H2_oef10"/>
+    <fullyQualifiedTypeName name="cui.H2_oef13"/>
+    <fullyQualifiedTypeName name="cui.H2_oef27"/>
+    <fullyQualifiedTypeName name="cui.H2_oef19"/>
+    <fullyQualifiedTypeName name="cui.StartUpPennezak"/>
+    <fullyQualifiedTypeName name="domein.Pennezak"/>
+    <fullyQualifiedTypeName name="cui.VormApplicatie"/>
+    <fullyQualifiedTypeName name="domein.Rechthoek"/>
+    <fullyQualifiedTypeName name="domein.Driehoek"/>
+    <fullyQualifiedTypeName name="cui.ProductApplicatie"/>
+    <fullyQualifiedTypeName name="domein.Product"/>
+    <fullyQualifiedTypeName name="cui.RekenmachineApp"/>
+    <fullyQualifiedTypeName name="domein.Rekenmachine"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="cui.RekeningApplicatie"/>
+    <fullyQualifiedTypeName name="domein.Tankstation"/>
+    <fullyQualifiedTypeName name="cui.RekeningOef12Applicatie"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="domein.Rekening"/>
+    <fullyQualifiedTypeName name="java.lang.reflect.Array"/>
+    <fullyQualifiedTypeName name="java.math.BigDecimal"/>
+    <fullyQualifiedTypeName name="dto.SpelerDTO"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.lang.IllegalArgumentException"/>
+</qualifiedTypeNameHistroy>

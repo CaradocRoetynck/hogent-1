@@ -1,0 +1,16 @@
+package domein;
+
+public class Doos
+{
+	private static final String DEFAULT_KLEUR = "rood";
+	private static final double DEFAULT_RIBBE = 1.0;
+	private final int aantalDozenGemaakt = 0;
+	private double lengte = 0;
+	private double breedte = 0;
+	private double hoogte = 0;
+	private String kleur = "";
+	private String code = "";
+	
+	
+
+}

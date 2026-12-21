@@ -1,0 +1,19 @@
+html {
+    background-color: gold;
+    font-family: sans-serif;
+    font-size: 4vh;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+img {
+    max-width: 100%;
+    background-color: white;
+    margin-left: 40px;
+}
+
+.inspringen {
+    margin-left: 40px;
+}

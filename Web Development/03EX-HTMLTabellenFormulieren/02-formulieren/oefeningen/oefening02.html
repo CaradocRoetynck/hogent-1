@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Keuzelijsten</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <h1>Maak de juiste keuze.</h1>
+    <form action="mailto:caradoc.roetynck@student.hogent.be" method="post" enctype="text/plain">
+
+        <label for="favSerie">Kies je favoriete serie</label>
+        <select name="favSerie" id="favSerie">
+            <option value="GoT">Game of Thrones</option>
+            <option value="PB">Peaky Blinders</option>
+            <option value="LCP">La Casa de Papel</option>
+            <option value="Ba">Baby</option>
+            <option value="Vk">Vikings</option>
+            <option value="Nm">Norsemen</option>
+        </select>
+        <br>
+        <label for="favLect">Kies je favoriete lector:</label>
+        <input list="favLectChoice" id="favLect" name="favLect" autocomplete>
+        <datalist id="favLectChoice">
+            <option value="Karine Samyn"></option>
+            <option value="Stefaan Samyn"></option>
+            <option value="Patrick Lauwaarts"></option>
+            <option value="Lotte Vansteendberghe"></option>
+            <option value="Stefaan De Cock"></option>
+        </datalist>
+        <br>
+        <input type="submit" value="Maak je keuze">
+    </form>
+</body>
+
+</html>
